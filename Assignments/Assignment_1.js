@@ -42,9 +42,15 @@ let z = 12345678901234567890n;
 console.log("The value of z is "+ z);
 console.log("Type of z is "+ typeof z);
 
-//let p = Symbol("id");
-//console.log("The value of p is "+ p);
-//console.log("Type of p is "+ typeof p);
+let p = Symbol("id");
+let user=
+{
+    name : "Tania",
+    [p] : 1234
+}
+
+console.log("value of p is " + user[p]);
+console.log("Type of p is "+typeof p);
 
 
 console.log("---------------------------------Question 2--------------------------------------------");
@@ -83,17 +89,16 @@ console.log("The value of x = " +x);
 x = 34445565667677678988998n;
 console.log("The value of x = " +x);
 
-//x = Symbol("id");
-//console.log("The value of x = " +x);
+x = Symbol("id");
 
-x = {
+let emp  = {
     name : "Tania",
-    id : 111,
+    [x] : 111,
     batch : "playwright"
     };
-console.log("The value of name = " +x.name);
-console.log("The value of name = " +x.id);
-console.log("The value of name = " +x.batch);
+
+console.log("The value of x = " +emp[x]);
+
 
 console.log("---------------------------------Question 3--------------------------------------------");
 /*

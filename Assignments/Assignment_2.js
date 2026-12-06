@@ -58,3 +58,12 @@ console.log('output will be true')
 console.log('Question 10------------------------------------------------------------------')
 console.log(null || undefined || "Playwright")
 console.log('output will be undefined')
+let marks = 94;
+
+ if( marks >=90 )
+ {
+    if (marks >= 95)
+        console.log(" A++");
+        
+    
+ }
